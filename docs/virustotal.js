@@ -8,17 +8,24 @@
 
 window.CRH_VT = {
  "amorous": {
-  "sha256": "f2c2e6eaa7d6eb2b3091933742f727db2bf7ef30942605f11959de13a02180ab",
-  "link": "https://www.virustotal.com/gui/file/f2c2e6eaa7d6eb2b3091933742f727db2bf7ef30942605f11959de13a02180ab",
+  "sha256": "2ac83ff87df679fa9ec87809b86a1ea045ddc2751fbe6e8f0ed3c8e34dd28e94",
+  "link": "https://www.virustotal.com/gui/file/2ac83ff87df679fa9ec87809b86a1ea045ddc2751fbe6e8f0ed3c8e34dd28e94",
   "malicious": 0,
   "suspicious": 0,
-  "undetected": 68,
-  "engines": 68,
+  "engines": 65,
   "flagged": {},
-  "date": "04.10.2026",
-  "summary": "ни один из 68 антивирусов ничего не нашёл",
-  "version": "1.0.1",
-  "release_tag": "amorous-v1.0.1"
+  "incomplete_engines": {
+   "Skyhigh": "timeout",
+   "Avast-Mobile": "type-unsupported",
+   "SymantecMobileInsight": "type-unsupported",
+   "BitDefenderFalx": "type-unsupported",
+   "Elastic": "type-unsupported",
+   "Cynet": "type-unsupported",
+   "Trustlook": "type-unsupported"
+  },
+  "date": "29.11.2026",
+  "version": "1.0.2",
+  "release_tag": "amorous-v1.0.2"
  },
  "atlyss": {
   "sha256": "ab9a4defad4c256c82211308ac8428a467935e5aa7f9da0453824a94cdcf24fa",
