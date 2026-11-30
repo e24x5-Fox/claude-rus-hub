@@ -224,11 +224,6 @@ def sitemap(catalog, games):
             + "</urlset>\n")
 
 
-INTRO = ('<p>Из каталога <a href="./">«Русификаторы с Клодом»</a>: переводы игр, собранные '
-         'вместе с нейросетью Claude. Установщик сам находит игру, делает резервные копии '
-         'и умеет вернуть всё как было.</p>')
-
-
 def game_page(text, g):
     """Страница игры из готовой главной: подменяются шапка, разметка и заголовок."""
     e = html.escape
@@ -244,8 +239,6 @@ def game_page(text, g):
         '<meta name="robots" content="index, follow">',
         # в шапке, до всех скриптов: side.js читает CRH_FOCUS сразу, а поиск и
         # вкладки прячет CSS по классу focus - не мелькают до отрисовки
-        f"<script>window.CRH_FOCUS = {json.dumps(g['slug'])};"
-        " document.documentElement.className += ' js focus';</script>",
         f'<link rel="canonical" href="{page_url(g)}">',
         f'<meta property="og:url" content="{page_url(g)}">',
         f'<meta property="og:image" content="{image}">',
@@ -257,21 +250,20 @@ def game_page(text, g):
         "</script>",
         "<!-- /seo:head -->",
     ])
-    text = replace(text, "seo:head", head, "")
-    text = replace(text, "seo:list", list_block([g]), "")
-    subs = [
-        (r"<title>.*?</title>", f"<title>{e(title)} — скачать | Русификаторы с Клодом</title>"),
-        (r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{e(short)}">'),
-        (r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{e(title)}">'),
-        (r'<meta property="og:description" content="[^"]*">',
-         f'<meta property="og:description" content="{e(short)}">'),
-        (r'<meta charset="utf-8">', '<meta charset="utf-8">\n<base href="../">'),
-        (r'<h1>.*?</h1>\s*<p>.*?</p>', f'<h1>{e(title)}</h1>\n      {INTRO}'),
-    ]
-    for pat, rep in subs:
-        text, n = re.subn(pat, lambda m, rep=rep: rep, text, count=1, flags=re.S)
-        if n != 1:
-            raise SystemExit(f"страница {g['slug']}: не нашёл {pat!r}")
+    text = replace(text, "seo:head", head, '<meta name="viewport" content="width=device-width, initial-scale=1">', keep=True)
+    anchor = '<main class="wrap page" id="page"></main>'
+    game = anchor.replace('id="page"', f'id="page" data-slug="{e(g["slug"])}"')
+    text = text.replace(anchor, game + "\n<noscript>" + list_block([g]) + "</noscript>", 1)
+    text = text.replace('<meta name="robots" content="noindex, follow">', '', 1)
+    text = text.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<base href="../">', 1)
+    text = re.sub(r"<title>.*?</title>", lambda _: f"<title>{e(title)} — скачать | Русификаторы с Клодом</title>", text, count=1)
+    metadata = (
+        f'<meta name="description" content="{e(short)}">\n'
+        f'<meta property="og:title" content="{e(title)}">\n'
+        f'<meta property="og:description" content="{e(short)}">\n'
+        '<link rel="icon" type="image/png" href="assets/favicon.png">\n'
+    )
+    text = text.replace("<!-- seo:head", metadata + "<!-- seo:head", 1)
     return text
 
 
@@ -284,13 +276,17 @@ def main():
                    '<link rel="icon" type="image/png" href="assets/favicon.png">', keep=True)
     text = replace(text, "seo:list", list_block(games),
                    '    <p class="empty">Каталог загружается…</p>')
-    text = stamp(text)
     page.write_text(text, encoding="utf-8", newline="\n")
+    game_template = (DOCS / "v2-game.html").read_text(encoding="utf-8")
     for g in games:
         out = DOCS / g["slug"]
         out.mkdir(exist_ok=True)
-        (out / "index.html").write_text(game_page(text, g), encoding="utf-8", newline="\n")
+        (out / "index.html").write_text(game_page(game_template, g), encoding="utf-8", newline="\n")
     (DOCS / "sitemap.xml").write_text(sitemap(catalog, games), encoding="utf-8", newline="\n")
+    old_page = DOCS / "old.html"
+    old_text = old_page.read_text(encoding="utf-8")
+    old_text = replace(old_text, "seo:list", list_block(games), "")
+    old_page.write_text(stamp(old_text), encoding="utf-8", newline="\n")
     print(f"seo: {len(games)} игр в разметке, у каждой своя страница")
 
 

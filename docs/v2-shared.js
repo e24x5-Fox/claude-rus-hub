@@ -70,7 +70,7 @@ function renderNav(page) {
   var counts = {};
   GAMES.forEach(function (g) { var k = kindOf(g); counts[k] = (counts[k] || 0) + 1; });
   var kinds = KINDS.map(function (k) {
-    return '<a href="v2.html#' + k.id + '"' + (page === k.id ? ' class="on"' : '') + '>' + k.title
+    return '<a href="./#' + k.id + '"' + (page === k.id ? ' class="on"' : '') + '>' + k.title
       + ' <span class="n">' + (counts[k.id] || 0) + '</span></a>';
   }).join('');
   // при переходе без перезагрузки шапка рисуется заново — старую убрать
@@ -78,7 +78,7 @@ function renderNav(page) {
   var nav = document.createElement('header');
   nav.className = 'nav';
   nav.innerHTML = '<div class="wrap nav-row">'
-    + '<a class="brand" href="v2.html"><img src="' + D + 'assets/mascot-wave.png" alt=""><span>Русификаторы <b>с Клодом</b></span></a>'
+    + '<a class="brand" href="./"><img src="' + D + 'assets/mascot-wave.png" alt=""><span>Русификаторы <b>с Клодом</b></span></a>'
     + '<nav class="kinds">' + kinds + '</nav>'
     + '<div class="me">'
     + '<a href="v2-music.html"' + (page === 'music' ? ' class="on"' : '') + '>' + ICON.note + '<span class="t">Музыка</span></a>'
@@ -181,7 +181,7 @@ function reactLoad() {
 function betaDock() {
   var dock = document.createElement('div');
   dock.className = 'beta-dock';
-  dock.innerHTML = '<button class="beta-pill" type="button" aria-expanded="false"><b>бета</b>'
+  dock.innerHTML = '<button class="beta-pill" type="button" aria-expanded="false"><b>Отзыв</b>'
     + '<span class="long">Как вам новый каталог?</span><span class="short">Как вам?</span></button>'
     + '<div class="beta-pop" role="dialog" aria-label="Как вам новый каталог?">'
     + '<div class="beta-head"><b>Как вам новый каталог?</b><button class="beta-x" type="button" title="Скрыть опрос" aria-label="Скрыть опрос">×</button></div>'
@@ -316,6 +316,7 @@ function renderFoot() {
     + '<a href="' + REPO + '" target="_blank" rel="noopener">GitHub</a>'
     + '<a href="' + REPO + '/releases" target="_blank" rel="noopener">Все релизы</a>'
     + '<a href="v2-about.html">Обо мне</a>'
+    + '<a href="old.html">Old</a>'
     + mascot('mascot-calm.png')
     + '</div>';
   document.body.appendChild(f);
@@ -421,6 +422,7 @@ function markPage(doc, body) {
 
 var Nav = (function () {
   var loaded = {};
+  var root = new URL("./", document.baseURI);
   document.querySelectorAll('script[src]').forEach(function (s) { loaded[s.getAttribute('src')] = 1; });
 
   function loadScript(src) {
@@ -428,7 +430,7 @@ var Nav = (function () {
       if (loaded[src]) return ok();
       loaded[src] = 1;
       var s = document.createElement('script');
-      s.src = src;
+      s.src = new URL(src, root).href;
       s.onload = s.onerror = function () { ok(); };
       document.body.appendChild(s);
     });
@@ -440,6 +442,9 @@ var Nav = (function () {
       clearInterval(window.pageTimer);
       if (push) history.pushState(null, '', url);
       document.title = doc.title;
+      var base = document.querySelector('base');
+      if (!base) { base = document.createElement('base'); document.head.prepend(base); }
+      base.href = root.href;
       document.querySelectorAll('[data-page]').forEach(function (n) { n.remove(); });
       doc.querySelectorAll('head style').forEach(function (st) {
         var n = document.createElement('style');
@@ -476,8 +481,9 @@ var Nav = (function () {
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a || a.target || e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
-    var url = new URL(a.getAttribute('href'), location.href);
-    if (url.origin !== location.origin || !/\.html$/.test(url.pathname)) return;
+    var url = new URL(a.getAttribute('href'), root);
+    if (url.origin !== root.origin || (url.pathname !== root.pathname
+        && !/^v2-(?:about|discord|game|music|support)\.html$/.test(url.pathname.slice(root.pathname.length)))) return;
     if (url.pathname === location.pathname && url.search === location.search) return;   // только якорь
     e.preventDefault();
     go(url.href, true);
