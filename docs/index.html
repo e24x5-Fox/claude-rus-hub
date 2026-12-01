@@ -1110,8 +1110,11 @@
     return game.slug === hash;
   });
   if (linkedGame) location.replace(new URL(linkedGame.slug + '/', document.baseURI));
-  var kind = ['ru', 'furry', 'mods'].includes(hash) ? hash : 'ru';
-  if (!KINDS.some(function (k) { return k.id === kind; })) kind = 'ru';
+  function catalogKind(fragment) {
+    if (fragment === 'mods') return 'mod';
+    return KINDS.some(function (k) { return k.id === fragment; }) ? fragment : 'ru';
+  }
+  var kind = catalogKind(hash);
   var engine = '';
 
   renderNav(kind);
@@ -1165,7 +1168,7 @@
   $('#q').addEventListener('input', draw);
   window.addEventListener('hashchange', function () {
     if (!$('#grid')) return;     // уже на другой странице (переход без перезагрузки)
-    kind = location.hash.slice(1) || 'ru'; engine = '';
+    kind = catalogKind(location.hash.slice(1)); engine = '';
     document.querySelectorAll('.kinds a').forEach(function (a) { a.classList.toggle('on', a.hash === '#' + kind); });
     draw();
   });
