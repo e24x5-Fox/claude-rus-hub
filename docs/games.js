@@ -285,7 +285,7 @@ window.CATALOG = {
       ],
       "banner": "assets/dragnwash.png",
       "status": "released",
-      "version": "1.2.1",
+      "version": "1.3.1",
       "adult": true,
       "tags": [
         "Unity",
@@ -311,17 +311,17 @@ window.CATALOG = {
           "value": "87 файлов"
         }
       ],
-      "install_size": "138 МБ",
+      "install_size": "68 МиБ",
       "release": {
         "tag_prefix": "dragnwash-",
         "asset": "DragNWash-RU-Setup.exe"
       },
       "links": {
-        "download": "https://github.com/e24x5-Fox/claude-rus-hub/releases",
+        "download": "https://github.com/e24x5-Fox/claude-rus-hub/releases/download/dragnwash-v1.3.1/DragNWash-RU-Setup.exe",
         "steam": "https://store.steampowered.com/app/4739660/",
         "guide": ""
       },
-      "note": "Проверено на версии игры под Unity 6000.3.14f1. Установщик сам находит игру в библиотеке Steam и умеет откатывать изменения."
+      "note": "Для Windows и Steam build 27075085. Русификатор адаптирован к декабрьскому хотфиксу, установщик пересобран на Rust. Проверены установка и побайтный откат на копии игры. Закройте игру перед установкой. Если проверка отклоняет файлы, проверьте целостность игры в Steam и повторите установку."
     },
     {
       "slug": "protogen",

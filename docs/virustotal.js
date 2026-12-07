@@ -47,17 +47,25 @@ window.CRH_VT = {
   }
  },
  "dragnwash": {
-  "sha256": "cf4a9b2ec72fcbe65af4f526d276fc7f3689e7f81c95d9c3c80b04ace159247d",
-  "link": "https://www.virustotal.com/gui/file/cf4a9b2ec72fcbe65af4f526d276fc7f3689e7f81c95d9c3c80b04ace159247d",
-  "malicious": 0,
+  "sha256": "3ef2edc49fb507c4dd5d4da6de8fa4f8ba1a0f90d75e1e2a909303868dd8e01e",
+  "link": "https://www.virustotal.com/gui/file/3ef2edc49fb507c4dd5d4da6de8fa4f8ba1a0f90d75e1e2a909303868dd8e01e",
+  "malicious": 1,
   "suspicious": 0,
-  "undetected": 53,
-  "engines": 53,
-  "flagged": {},
-  "date": "26.11.2026",
-  "summary": "ни один из 53 антивирусов ничего не нашёл",
-  "version": "1.2.1",
-  "release_tag": "dragnwash-v1.3"
+  "engines": 67,
+  "flagged": {
+   "Trapmine": "suspicious.low.ml.score"
+  },
+  "incomplete_engines": {
+   "Bkav": "failure",
+   "Avast-Mobile": "type-unsupported",
+   "SymantecMobileInsight": "type-unsupported",
+   "BitDefenderFalx": "type-unsupported",
+   "Trustlook": "type-unsupported",
+   "Elastic": "type-unsupported"
+  },
+  "date": "07.12.2026",
+  "version": "1.3.1",
+  "release_tag": "dragnwash-v1.3.1"
  },
  "easydelivery": {
   "sha256": "b82ba58adfd88be8e681a9b264ff09c44b112c226ac3cda6b6776a31a7482ed1",
