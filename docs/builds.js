@@ -2,7 +2,7 @@
    пишет tools/builds_snapshot.py из GitHub Actions раз в сутки. Руками
    не править. С docs/verified.js даёт плашку версии игры. */
 window.CRH_BUILDS = {
- "checked": "2026-12-13",
+ "checked": "2026-12-14",
  "games": {
   "dragnwash": {
    "build": "27075085",
@@ -120,8 +120,8 @@ window.CRH_BUILDS = {
    "appid": "4984870"
   },
   "casualtiesunknown": {
-   "build": "26666273",
-   "updated": 1794658902,
+   "build": "27388784",
+   "updated": 1797274414,
    "appid": "4576490"
   }
  }

@@ -1547,16 +1547,42 @@ window.CRH_DOWNLOADS = {
    "lethalcompany": 867,
    "giggleland": 665,
    "lucidcheats": 12
+  },
+  "2026-12-14": {
+   "casualtiesunknown": 143,
+   "selkie": 326,
+   "spydropsgaiden": 21,
+   "dragnwash": 850,
+   "protogen": 216,
+   "protogen2": 276,
+   "amorous": 170,
+   "bodycam": 9950,
+   "oddremedy": 57,
+   "atlyss": 254,
+   "lucidcats": 231,
+   "kemopop": 24,
+   "meetcute": 2,
+   "meetcute2": 16,
+   "tailsandpines": 14,
+   "webfishing": 26,
+   "feedthecups": 11,
+   "warriorcats": 1209,
+   "lockdown": 24,
+   "easydelivery": 233,
+   "repo": 2086,
+   "lethalcompany": 867,
+   "giggleland": 666,
+   "lucidcheats": 12
   }
  },
  "thunderstore": {
   "easydelivery": {
-   "downloads": 217,
+   "downloads": 218,
    "rating": 0,
    "version": "1.0.1"
   },
   "repo": {
-   "downloads": 1953,
+   "downloads": 1958,
    "rating": 2,
    "version": "1.0.4"
   },
