@@ -88,3 +88,21 @@
      наклейка, положенная поверх окна. */
   --mascot-shadow:drop-shadow(0 3px 10px rgba(139,92,246,.28));
 }
+
+/* Lis Ryadom — display typography */
+@font-face {
+  font-family: "Lis Ryadom";
+  src: url("assets/fonts/lis-ryadom/LisRyadom-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lis Ryadom";
+  src: url("assets/fonts/lis-ryadom/LisRyadom-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+html body :is(h1, h2, h3, h4, .brand, .body .name, .section-title, .side-title,
+  .thanks-title, .nav a, button, .btn, .btn-mini, .dcard-btn, .v2-try-go) {
+  font-family: "Lis Ryadom", var(--mono);
+}
