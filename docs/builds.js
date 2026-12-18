@@ -2,7 +2,7 @@
    пишет tools/builds_snapshot.py из GitHub Actions раз в сутки. Руками
    не править. С docs/verified.js даёт плашку версии игры. */
 window.CRH_BUILDS = {
- "checked": "2026-12-17",
+ "checked": "2026-12-18",
  "games": {
   "dragnwash": {
    "build": "27075085",
@@ -25,8 +25,8 @@ window.CRH_BUILDS = {
    "appid": "778700"
   },
   "bodycam": {
-   "build": "26975234",
-   "updated": 1795790303,
+   "build": "27475125",
+   "updated": 1797530332,
    "appid": "2406770"
   },
   "oddremedy": {
@@ -40,8 +40,8 @@ window.CRH_BUILDS = {
    "appid": "2768430"
   },
   "lucidcats": {
-   "build": "26900319",
-   "updated": 1795542273,
+   "build": "27467493",
+   "updated": 1797577706,
    "appid": "4778540"
   },
   "kemopop": {
@@ -100,8 +100,8 @@ window.CRH_BUILDS = {
    "appid": "1966720"
   },
   "lucidcheats": {
-   "build": "26900319",
-   "updated": 1795542273,
+   "build": "27467493",
+   "updated": 1797577706,
    "appid": "4778540"
   },
   "giggleland": {
@@ -110,8 +110,8 @@ window.CRH_BUILDS = {
    "appid": "3370490"
   },
   "spydropsgaiden": {
-   "build": "25878071",
-   "updated": 1791794698,
+   "build": "26994635",
+   "updated": 1797555052,
    "appid": "4152490"
   },
   "selkie": {
