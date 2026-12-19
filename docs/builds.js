@@ -2,7 +2,7 @@
    пишет tools/builds_snapshot.py из GitHub Actions раз в сутки. Руками
    не править. С docs/verified.js даёт плашку версии игры. */
 window.CRH_BUILDS = {
- "checked": "2026-12-18",
+ "checked": "2026-12-19",
  "games": {
   "dragnwash": {
    "build": "27075085",
@@ -30,8 +30,8 @@ window.CRH_BUILDS = {
    "appid": "2406770"
   },
   "oddremedy": {
-   "build": "27040428",
-   "updated": 1796067438,
+   "build": "27514391",
+   "updated": 1797623502,
    "appid": "1745680"
   },
   "atlyss": {
@@ -40,8 +40,8 @@ window.CRH_BUILDS = {
    "appid": "2768430"
   },
   "lucidcats": {
-   "build": "27467493",
-   "updated": 1797577706,
+   "build": "27508500",
+   "updated": 1797608171,
    "appid": "4778540"
   },
   "kemopop": {
@@ -100,8 +100,8 @@ window.CRH_BUILDS = {
    "appid": "1966720"
   },
   "lucidcheats": {
-   "build": "27467493",
-   "updated": 1797577706,
+   "build": "27508500",
+   "updated": 1797608171,
    "appid": "4778540"
   },
   "giggleland": {
