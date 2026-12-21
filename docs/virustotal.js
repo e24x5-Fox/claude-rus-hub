@@ -94,37 +94,23 @@ window.CRH_VT = {
   "release_tag": "feedthecups-v1.0.1"
  },
  "giggleland": {
-  "version": "1.0.10",
-  "release_tag": "giggleland-v1.0.10",
-  "sha256": "593209a3bf0bdb95a72cc8d6d91079e3794754cff047c79cfb86534c47c33272",
-  "link": "https://www.virustotal.com/gui/file/593209a3bf0bdb95a72cc8d6d91079e3794754cff047c79cfb86534c47c33272",
-  "date": "26.11.2026",
+  "sha256": "ab55c73f17cd662a1bf7559c960df20cd67e1bcf3f42ab44651b43eca5ad2e7b",
+  "link": "https://www.virustotal.com/gui/file/ab55c73f17cd662a1bf7559c960df20cd67e1bcf3f42ab44651b43eca5ad2e7b",
   "malicious": 0,
   "suspicious": 0,
-  "engines": 54,
+  "engines": 67,
   "flagged": {},
   "incomplete_engines": {
-   "Bkav": "timeout",
-   "DrWeb": "timeout",
-   "Varist": "timeout",
-   "TrendMicro": "timeout",
-   "VBA32": "timeout",
-   "Avast": "timeout",
-   "ClamAV": "timeout",
-   "Kaspersky": "timeout",
-   "BitDefender": "timeout",
-   "Skyhigh": "timeout",
-   "Zillya": "timeout",
-   "Rising": "timeout",
-   "MaxSecure": "timeout",
-   "AVG": "timeout",
    "Avast-Mobile": "type-unsupported",
    "SymantecMobileInsight": "type-unsupported",
    "BitDefenderFalx": "type-unsupported",
    "Elastic": "type-unsupported",
    "Cynet": "type-unsupported",
    "Trustlook": "type-unsupported"
-  }
+  },
+  "date": "21.12.2026",
+  "version": "1.1.0",
+  "release_tag": "giggleland-v1.1.0"
  },
  "kemopop": {
   "sha256": "6413981e9579ce4ea1a9b512f5f04cca89cb1193580286b82fd209619ce045b2",
@@ -231,17 +217,21 @@ window.CRH_VT = {
   "release_tag": "protogen2-v1.1.1"
  },
  "repo": {
-  "sha256": "9e4d43ffdd3acc8454cdad68c9cd4a579c452f258a6d186aa987824a0efe32ee",
-  "link": "https://www.virustotal.com/gui/file/9e4d43ffdd3acc8454cdad68c9cd4a579c452f258a6d186aa987824a0efe32ee",
+  "sha256": "0fa0925bd9c7faa7de87c1a3847a358e9cd430162e9a24c863b5a300f8bd7a35",
+  "link": "https://www.virustotal.com/gui/file/0fa0925bd9c7faa7de87c1a3847a358e9cd430162e9a24c863b5a300f8bd7a35",
   "malicious": 0,
   "suspicious": 0,
-  "undetected": 65,
-  "engines": 65,
+  "engines": 69,
   "flagged": {},
-  "date": "09.11.2026",
-  "summary": "ни один из 65 антивирусов ничего не нашёл",
-  "version": "1.0.3",
-  "release_tag": "repo-v1.0.3"
+  "incomplete_engines": {
+   "Avast-Mobile": "type-unsupported",
+   "SymantecMobileInsight": "type-unsupported",
+   "BitDefenderFalx": "type-unsupported",
+   "Trustlook": "type-unsupported"
+  },
+  "date": "21.12.2026",
+  "version": "1.0.5",
+  "release_tag": "repo-v1.0.5"
  },
  "spydropsgaiden": {
   "sha256": "a668ee7f8d8063fd89acf3b5a4e32f951410dd6f497e2ffab2461f54a1580c10",
@@ -309,17 +299,21 @@ window.CRH_VT = {
   "release_tag": "lucidcheats-v1.0.1"
  },
  "casualtiesunknown": {
-  "sha256": "2e9f256c54dc5d77c4632a5ab1821f804fe3d316efab6aad1ac3eabf838dc1a1",
-  "link": "https://www.virustotal.com/gui/file/2e9f256c54dc5d77c4632a5ab1821f804fe3d316efab6aad1ac3eabf838dc1a1",
+  "sha256": "265f66fa0f1aa652f8ff8fb187054e5aacd534dc1d50eabbf01dae6d69874b87",
+  "link": "https://www.virustotal.com/gui/file/265f66fa0f1aa652f8ff8fb187054e5aacd534dc1d50eabbf01dae6d69874b87",
   "malicious": 0,
   "suspicious": 0,
-  "undetected": 56,
-  "engines": 56,
+  "engines": 69,
   "flagged": {},
-  "date": "25.11.2026",
-  "summary": "ни один из 56 антивирусов ничего не нашёл",
-  "version": "0.3.0",
-  "release_tag": "casualtiesunknown-v0.3.0"
+  "incomplete_engines": {
+   "Trustlook": "type-unsupported",
+   "SymantecMobileInsight": "type-unsupported",
+   "BitDefenderFalx": "type-unsupported",
+   "Avast-Mobile": "type-unsupported"
+  },
+  "date": "21.12.2026",
+  "version": "0.4.0",
+  "release_tag": "casualtiesunknown-v0.4.0"
  },
  "selkie": {
   "sha256": "8422ed8be368bf8d8300b8f8c37b48bce699635c9abe80ef99722a500adf797b",
@@ -348,16 +342,22 @@ window.CRH_VT = {
   "release_tag": "bodycam-v1.1.1"
  },
  "lucidcats": {
-  "sha256": "0038eebc61a4485d5070a6131d8816cad66c16e31e234a50f335ad9272026b7e",
-  "link": "https://www.virustotal.com/gui/file/0038eebc61a4485d5070a6131d8816cad66c16e31e234a50f335ad9272026b7e",
+  "sha256": "55b84139e35d73607112ae4d63817af52028eb7578fcd8539efd91b7dc09ec27",
+  "link": "https://www.virustotal.com/gui/file/55b84139e35d73607112ae4d63817af52028eb7578fcd8539efd91b7dc09ec27",
   "malicious": 0,
   "suspicious": 0,
-  "undetected": 63,
-  "engines": 63,
+  "engines": 67,
   "flagged": {},
-  "date": "26.11.2026",
-  "summary": "ни один из 63 антивирусов ничего не нашёл",
-  "version": "1.4.0",
-  "release_tag": "lucidcats-v1.4.0"
+  "incomplete_engines": {
+   "Skyhigh": "timeout",
+   "TrellixENS": "timeout",
+   "Trustlook": "type-unsupported",
+   "SymantecMobileInsight": "type-unsupported",
+   "BitDefenderFalx": "type-unsupported",
+   "Avast-Mobile": "type-unsupported"
+  },
+  "date": "21.12.2026",
+  "version": "1.5.0",
+  "release_tag": "lucidcats-v1.5.0"
  }
 };

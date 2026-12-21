@@ -142,39 +142,39 @@ window.CATALOG = {
       ],
       "banner": "assets/casualtiesunknown.jpg",
       "status": "released",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "adult": false,
       "tags": [
         "Unity",
         "Windows",
         "Выживание"
       ],
-      "summary": "Отдельный язык «Фуриный»: ласковые меню, вещи, подсказки и речь трёх персонажей. В 0.3.0 усилена адаптация: 2387 строк вместо 989.",
+      "summary": "Отдельный язык «Фуриный» для полной игры. Адаптированы меню, предметы, подсказки и речь Эксперимента, Милки и Дюны.",
       "scope": [
         {
-          "label": "Адаптировано",
-          "value": "2387 строк"
+          "label": "Сверено с оригиналом",
+          "value": "5962 поля"
         },
         {
-          "label": "Реплики",
-          "value": "1268 строк"
+          "label": "Язык",
+          "value": "ru-FUR"
         },
         {
           "label": "Игра",
-          "value": "1.0.2 / build 26666273"
+          "value": "1.1.0 / build 27388784"
         }
       ],
-      "install_size": "72 МБ",
+      "install_size": "6,1 МБ",
       "links": {
-        "download": "https://github.com/e24x5-Fox/claude-rus-hub/releases/tag/casualtiesunknown-v0.3.0",
+        "download": "https://github.com/e24x5-Fox/claude-rus-hub/releases/download/casualtiesunknown-v0.4.0/CasualtiesUnknown-Furry-Setup-0.4.0.exe",
         "steam": "https://store.steampowered.com/app/4576490/",
         "guide": "https://steamcommunity.com/sharedfiles/filedetails/?id=3839291453"
       },
-      "note": "Расширенная фуриная адаптация русского перевода сообщества. Манера Эксперимента, Милки и Дюны сохранена. Диагнозы, дозировки и условия действий узнаваемы; научные PDA и часть тяжёлых сцен остаются серьёзными. Полного прохождения и визуальной проверки всех реплик не было. Отдельный язык ru-FUR; другие языки сохраняются. Обновление с 0.2.1 без предварительного удаления.",
+      "note": "Steam build 27388784. Для полной игры 1.1.0. Обновлены предметы, экран сохранений, настройки пятого слоя и режимы снаряжения. В главном меню нажмите капсулу слева, откройте Language и выберите «Фуриный (ru-FUR)». Демоверсия не поддерживается. Авторы исходного перевода и условия использования указаны в README.txt и LICENSE.upstream.md. Перед установкой закройте игру.",
       "release": {
         "repo": "e24x5-Fox/claude-rus-hub",
         "tag_prefix": "casualtiesunknown-v",
-        "asset": "CasualtiesUnknown-Furry-Setup-0.3.0.exe"
+        "asset": "CasualtiesUnknown-Furry-Setup-0.4.0.exe"
       }
     },
     {
@@ -615,7 +615,7 @@ window.CATALOG = {
     {
       "slug": "lucidcats",
       "engine": "Unity",
-      "lines": 809,
+      "lines": 842,
       "title": "Lucid Cats",
       "aliases": [
         "Люсид кэтс",
@@ -625,7 +625,7 @@ window.CATALOG = {
       ],
       "banner": "assets/lucidcats.png",
       "status": "released",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "adult": false,
       "tags": [
         "Unity",
@@ -633,41 +633,41 @@ window.CATALOG = {
         "Мультиплеер",
         "Хоррор"
       ],
-      "summary": "Русский перевод меню, диалогов, заданий, вещей, эффектов и подсказок кооперативного хоррора. Версия 1.4.0 адаптирована к свежему обновлению игры.",
+      "summary": "Русский перевод меню, диалогов, заданий и подсказок. Добавлены спокойный режим и управление сохранениями.",
       "scope": [
         {
           "label": "Сцены и данные",
-          "value": "723 места"
+          "value": "746 полей"
         },
         {
           "label": "Код",
-          "value": "79 мест"
+          "value": "89 строк"
         },
         {
           "label": "Текстуры",
-          "value": "7 надписей"
+          "value": "7 текстур"
         },
         {
           "label": "Названия на экране",
-          "value": "38"
+          "value": "40"
         },
         {
           "label": "Версия игры",
-          "value": "build 26900319"
+          "value": "build 27508500"
         }
       ],
-      "install_size": "99 МБ",
+      "install_size": "40,4 МБ",
       "release": {
         "repo": "e24x5-Fox/claude-rus-hub",
         "tag_prefix": "lucidcats-v",
         "asset": "LucidCats-RU-Setup.exe"
       },
       "links": {
-        "download": "https://github.com/e24x5-Fox/claude-rus-hub/releases/tag/lucidcats-v1.4.0",
+        "download": "https://github.com/e24x5-Fox/claude-rus-hub/releases/download/lucidcats-v1.5.0/LucidCats-RU-Setup.exe",
         "steam": "https://store.steampowered.com/app/4778540/",
         "guide": "https://steamcommunity.com/sharedfiles/filedetails/?id=3815459213"
       },
-      "note": "Под Steam build 26900319. Добавлены эффекты предметов, рождественские вещи, новые комнаты и голосовая подсказка. Ключи предметов, заданий, достижений и сетевых сравнений сохранены; названия ценностей переводятся при показе. Проверены готовый EXE, установка, точный откат и уведомления. Полного игрового и сетевого прохождения новой версии не было. Дополнительный LucidCatsCheats в комплект не входит; его совместимость с обновлением отдельно не подтверждена."
+      "note": "Steam build 27508500. Обновлены спокойный режим, управление сохранениями и настройки изображения. Переведены 746 полей, 89 строк в коде и 7 текстур. Не восстанавливайте старые DLL поверх новой версии игры. Перед установкой закройте игру."
     },
     {
       "slug": "kemopop",
@@ -1144,7 +1144,7 @@ window.CATALOG = {
       "slug": "repo",
       "kind": "furry",
       "engine": "Unity",
-      "lines": 1094,
+      "lines": 1390,
       "words": 2600,
       "title": "R.E.P.O. — Фуриный",
       "aliases": [
@@ -1157,7 +1157,7 @@ window.CATALOG = {
       ],
       "banner": "assets/repo.png",
       "status": "released",
-      "version": "1.0.3",
+      "version": "1.0.5",
       "adult": false,
       "tags": [
         "Unity",
@@ -1166,15 +1166,15 @@ window.CATALOG = {
         "Мультиплеер",
         "Шуточный"
       ],
-      "summary": "Не перевод, а фуривизатор: у R.E.P.O. русского нет вовсе, и весь интерфейс сразу переведён ласковым фуриным диалектом. Роботы — пушистики, ценности — блестяшечки, сохранение — сохраняшка, «Стереть сохраняшку? Дя! / Неть...». Реплики роботов в чат тоже по-фуриному, а кириллицу в узком шрифте дорисовывает Oswald.",
+      "summary": "Фуриный перевод интерфейса и чата роботов. Роботы стали пушистиками, ценности — блестяшечками, а сохранения — сохраняшками.",
       "scope": [
         {
-          "label": "Интерфейс",
-          "value": "603 строки"
+          "label": "Шесть таблиц",
+          "value": "898 строк"
         },
         {
           "label": "Наряды и надписи",
-          "value": "491"
+          "value": "492"
         },
         {
           "label": "Чат роботов",
@@ -1185,18 +1185,18 @@ window.CATALOG = {
           "value": "Oswald под Teko"
         }
       ],
-      "install_size": "72 МБ",
+      "install_size": "5,9 МБ",
       "release": {
         "tag_prefix": "repo-",
         "asset": "REPO-Furry-Setup.exe"
       },
       "links": {
-        "download": "https://github.com/e24x5-Fox/claude-rus-hub/releases",
+        "download": "https://github.com/e24x5-Fox/claude-rus-hub/releases/download/repo-v1.0.5/REPO-Furry-Setup.exe",
         "mod": "https://thunderstore.io/c/repo/p/ClaudeRusHub/REPOFurryRU/",
         "steam": "https://store.steampowered.com/app/3241660/",
         "guide": "https://steamcommunity.com/sharedfiles/filedetails/?id=3823269294"
       },
-      "note": "Два пути на выбор: мод на Thunderstore (r2modman или Thunderstore Mod Manager, кнопка «Install with Mod Manager») или установщик — он сам найдёт игру, поставит BepInEx и мод, а кнопкой «Удалить» снимет всё. Перевод виден при любом языке игры: фуриный текст ложится и на выбранный в настройках язык. Мод клиентский: остальным игрокам ставить не нужно."
+      "note": "Steam build 26893562. Обновлены шесть таблиц перевода, включая субтитры, управление и синтез речи. Для обычной установки используйте EXE. Для профиля менеджера модов используйте REPOFurryRU из Thunderstore. Не устанавливайте оба варианта одновременно. Перед установкой закройте игру."
     },
     {
       "slug": "lethalcompany",
@@ -1260,7 +1260,7 @@ window.CATALOG = {
     {
       "slug": "giggleland",
       "engine": "Unity",
-      "lines": 1898,
+      "lines": 2181,
       "words": 17000,
       "title": "Giggleland",
       "aliases": [
@@ -1273,43 +1273,43 @@ window.CATALOG = {
       ],
       "banner": "assets/giggleland.png",
       "status": "released",
-      "version": "1.0.10",
+      "version": "1.1.0",
       "adult": false,
       "tags": [
         "Unity",
         "Windows",
         "Хоррор"
       ],
-      "summary": "Перевод хоррора про заброшенный детский парк: меню и настройки, субтитры всех диалогов и телевизоров, задания, записки и дневник, подсказки и титры с песнями. Озвучка остаётся родной, субтитры идут по-русски; кириллица дорисована в фирменные шрифты игры.",
+      "summary": "Русские меню, задания, субтитры, записки и подсказки в заброшенном парке. Переведён режим свободной прогулки. Озвучка оригинальная.",
       "scope": [
         {
-          "label": "Строки",
-          "value": "1898"
+          "label": "Таблица локализации",
+          "value": "2181 запись"
         },
         {
-          "label": "Субтитры",
-          "value": "690 реплик"
+          "label": "Маркеры субтитров",
+          "value": "746"
         },
         {
-          "label": "Объём",
-          "value": "~17 тыс. слов"
+          "label": "Изображения",
+          "value": "37"
         },
         {
           "label": "Шрифты",
-          "value": "как в оригинале"
+          "value": "3"
         }
       ],
-      "install_size": "147 МБ",
+      "install_size": "71,7 МБ",
       "release": {
         "tag_prefix": "giggleland-",
         "asset": "Giggleland-RU-Setup.exe"
       },
       "links": {
         "guide": "https://steamcommunity.com/sharedfiles/filedetails/?id=3838873547",
-        "download": "https://github.com/e24x5-Fox/claude-rus-hub/releases/download/giggleland-v1.0.10/Giggleland-RU-Setup.exe",
+        "download": "https://github.com/e24x5-Fox/claude-rus-hub/releases/download/giggleland-v1.1.0/Giggleland-RU-Setup.exe",
         "steam": "https://store.steampowered.com/app/3370490/"
       },
-      "note": "Для Steam build 26620246. Установщик 1.0.10 исправляет выбор сценария Eliot’s Adventure: восстановлены 15 технических имён NPC, перевод реплик сохранён. Установка и точный откат проверены на отдельных копиях. Полное прохождение и исчезновение финального чёрного экрана пока не подтверждены; возможны английские реплики нового сценария. Закройте игру перед установкой. Если проверка отклоняет файлы, проверьте целостность в Steam и повторите установку; сохранения удалять не нужно. Не восстанавливайте старые резервные копии поверх обновления. Озвучка оригинальная."
+      "note": "Steam build 27548530. Добавлены перевод свободной прогулки, подсказок, заданий и новых реплик. Обновлены надписи на 37 изображениях и три шрифта. Озвучка оригинальная. Если файлы не совпадают, проверьте целостность игры в Steam. Не восстанавливайте старые резервные копии поверх обновления. Перед установкой закройте игру."
     },
     {
       "slug": "lucidcheats",
