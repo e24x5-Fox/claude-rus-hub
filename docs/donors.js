@@ -2,7 +2,7 @@
    Actions по списку донатов DonationAlerts. Ник, сумма и последнее сообщение.
    Без ключа DA_TOKEN скрипт файл не трогает — тогда его можно вести руками. */
 window.CRH_DONORS = {
- "updated": "2026-12-25T18:57Z",
+ "updated": "2026-12-30T19:52Z",
  "rules": {
   "base_days": 7,
   "rub_per_day": 10,
@@ -24,13 +24,6 @@ window.CRH_DONORS = {
    "currency": "RUB",
    "message": "Спасибо за руссик!",
    "until": "2027-02-20"
-  },
-  {
-   "name": "Tw1ll",
-   "amount": 50,
-   "currency": "RUB",
-   "message": "пасибки за перевод казуалки",
-   "until": "2026-12-30"
   }
  ]
 };
